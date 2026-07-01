@@ -1,0 +1,125 @@
+{
+  "project": "Cowbridge Moovers Running Club",
+  "startedAt": "2026-07-01T15:17:18Z",
+  "updatedAt": "16:51",
+  "overallPct": 100,
+  "status": "DONE \u2014 demo ready",
+  "etaNote": "Finished. Club site live on :8898, responsive + verified.",
+  "phases": [
+    {
+      "id": "P0",
+      "name": "Recon & scaffold",
+      "status": "done",
+      "pct": 100
+    },
+    {
+      "id": "P1",
+      "name": "Live progress tracker",
+      "status": "done",
+      "pct": 100
+    },
+    {
+      "id": "P2",
+      "name": "Design system & content",
+      "status": "done",
+      "pct": 100
+    },
+    {
+      "id": "P3",
+      "name": "Higgsfield imagery",
+      "status": "done",
+      "pct": 100
+    },
+    {
+      "id": "P4",
+      "name": "Build club website",
+      "status": "done",
+      "pct": 100
+    },
+    {
+      "id": "P5",
+      "name": "Verify & polish",
+      "status": "done",
+      "pct": 100
+    }
+  ],
+  "log": [
+    {
+      "t": "16:17",
+      "msg": "Repo created at ~/cowbridge-moovers"
+    },
+    {
+      "t": "16:17",
+      "msg": "Flutter located, web enabled, Chrome present"
+    },
+    {
+      "t": "16:17",
+      "msg": "Hero image generation started (Higgsfield)"
+    },
+    {
+      "t": "16:17",
+      "msg": "Progress tracker BUILT + LIVE at localhost:8899"
+    },
+    {
+      "t": "16:17",
+      "msg": "Deciding content: sessions, membership, groups, events, gallery, contact"
+    },
+    {
+      "t": "16:17",
+      "msg": "Creating the club website Flutter project\u2026"
+    },
+    {
+      "t": "16:18",
+      "msg": "Hero image completed + downloaded to site assets"
+    },
+    {
+      "t": "16:18",
+      "msg": "2 more images generating (beginners, trail)"
+    },
+    {
+      "t": "16:18",
+      "msg": "Writing the club website: nav, hero, sessions, groups, membership, events, gallery, contact"
+    },
+    {
+      "t": "16:23",
+      "msg": "Beginners + trail images completed + downloaded"
+    },
+    {
+      "t": "16:23",
+      "msg": "Club website code complete: 11 sections, responsive, branded"
+    },
+    {
+      "t": "16:23",
+      "msg": "Compiling the club site to Flutter web\u2026"
+    },
+    {
+      "t": "16:51",
+      "msg": "Site rebuilt after responsive-layout fixes"
+    },
+    {
+      "t": "16:51",
+      "msg": "Verified: desktop + mobile clean, 0 console errors"
+    },
+    {
+      "t": "16:51",
+      "msg": "DONE \u2014 Cowbridge Moovers site is demo-ready \ud83c\udf89"
+    }
+  ],
+  "images": [
+    {
+      "label": "Hero \u2014 club run, Vale of Glamorgan",
+      "status": "done",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EwLVCI9XteijhfowruSQQ2aztK/hf_20260701_151249_c0bf3163-0ef0-4de5-9512-92fb31273ac1_min.webp"
+    },
+    {
+      "label": "Beginners C25K group",
+      "status": "done",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EwLVCI9XteijhfowruSQQ2aztK/hf_20260701_151748_97de3153-675c-44d6-b251-6e3e9f0bfeab_min.webp"
+    },
+    {
+      "label": "Trail runner, Vale ridge",
+      "status": "done",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EwLVCI9XteijhfowruSQQ2aztK/hf_20260701_151755_eb6b5a5e-4032-423b-b523-ffcd35b315c4_min.webp"
+    }
+  ]
+}
