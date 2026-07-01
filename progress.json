@@ -1,10 +1,10 @@
 {
   "project": "Cowbridge Moovers Running Club",
   "startedAt": "2026-07-01T15:17:18Z",
-  "updatedAt": "16:51",
+  "updatedAt": "17:00",
   "overallPct": 100,
   "status": "DONE \u2014 demo ready",
-  "etaNote": "Finished. Club site live on :8898, responsive + verified.",
+  "etaNote": "Polished & verified \u2014 clean hero, branded favicon, 0 errors",
   "phases": [
     {
       "id": "P0",
@@ -103,13 +103,25 @@
     {
       "t": "16:51",
       "msg": "DONE \u2014 Cowbridge Moovers site is demo-ready \ud83c\udf89"
+    },
+    {
+      "t": "16:57",
+      "msg": "Regenerated hero (no text artifact) + added branded favicon/app icons"
+    },
+    {
+      "t": "16:57",
+      "msg": "Rebuilt + re-verifying"
+    },
+    {
+      "t": "17:00",
+      "msg": "Verified: new hero clean, favicon 200, 0 console errors \u2713"
     }
   ],
   "images": [
     {
-      "label": "Hero \u2014 club run, Vale of Glamorgan",
+      "label": "Hero \u2014 club run, Vale of Glamorgan (v2, clean)",
       "status": "done",
-      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EwLVCI9XteijhfowruSQQ2aztK/hf_20260701_151249_c0bf3163-0ef0-4de5-9512-92fb31273ac1_min.webp"
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EwLVCI9XteijhfowruSQQ2aztK/hf_20260701_155342_7112e483-275c-4589-bedb-83dda39c4934_min.webp"
     },
     {
       "label": "Beginners C25K group",
